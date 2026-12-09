@@ -2,9 +2,11 @@
 # and creates a PR on new versions.
 name: Update dfx
 on:
-  schedule:
-    # check for new dfx versions weekly
-    - cron: '30 3 * * FRI'
+  # The weekly schedule is disabled: snsdemo is being shut down (see https://github.com/dfinity/snsdemo/issues/628) and will be archived, so dfx bumps are no longer wanted. The workflow can still be run by hand.
+  #
+  # schedule:
+  #   # check for new dfx versions weekly
+  #   - cron: '30 3 * * FRI'
   workflow_dispatch:
   # Provide an option to run this manually.
   push:
